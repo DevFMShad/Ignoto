@@ -1,5 +1,5 @@
 window.IGNOTO = {
-  "updated": "2026-11-28T14:54:31.847Z",
+  "updated": "2026-11-28T23:14:19.479Z",
   "topics": [
     {
       "id": "safety",
@@ -28,7 +28,7 @@ window.IGNOTO = {
       "title": "সব মাস ২৮ দিনের হলে কী হতো?",
       "description": "প্রতিটা মাস ঠিক ২৮ দিনের, প্রতি মাস শুরু রবিবারে, শেষ শনিবারে। এমন ক্যালেন্ডার সত্যিই বানানো হয়েছিল।\nআর কোডাক কোম্পানি ১৯৮৯ সাল পর্যন্ত এই ১৩ মাসের ক্যালেন্ডারেই চলেছে।\n\n১৯০২ সালে মোজেস কটসওয়ার্থ বছরটাকে ১৩টা সমান মাসে ভাগ করলেন, জুন আর জুলাইয়ের মাঝে বসালেন নতুন মাস \"সল\"। লিগ অব নেশনস ১৩০টা প্রস্তাবের মধ্যে এটাকেই সেরা বেছেছিল। কিন্তু ১৩ × ২৮ = ৩৬৪, আর বাকি একটা দিন কোনো সপ্তাহে পড়ে না। সেই একটা দিনের জন্যই পৃথিবী এটা নেয়নি।\n\nআপনি হলে কোনটা নিতেন, ১২ মাস না ১৩ মাস? কমেন্টে শুধু সংখ্যাটা লিখুন।\n\nতথ্যসূত্র (ভুল পেলে কমেন্টে জানান):\n• International Fixed Calendar: https://en.wikipedia.org/wiki/International_Fixed_Calendar\n• IISG, A Matter of Time: https://www.iisg.nl/collections/matter-of-time/fixed-calendar.php\n• ১৯৩১ সালে লিগ অব নেশনসে ধর্মীয় আপত্তি (JTA আর্কাইভ): https://www.jta.org/archive/jewish-case-against-shifting-sabbath-presented-to-league-of-nations-calendar-reform-conference-by-ch\n\n#ক্যালেন্ডার #ইতিহাস #বিজ্ঞান",
       "published": "2026-11-26T12:00:20+00:00",
-      "views": 63,
+      "views": 64,
       "short": true,
       "topic": "basics"
     },
