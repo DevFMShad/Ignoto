@@ -1,5 +1,5 @@
 window.IGNOTO = {
-  "updated": "2026-11-30T05:43:22.451Z",
+  "updated": "2026-11-30T18:03:20.361Z",
   "topics": [
     {
       "id": "safety",
@@ -24,11 +24,20 @@ window.IGNOTO = {
   ],
   "videos": [
     {
+      "id": "N65ysAPgABU",
+      "title": "রিজার্ভ চুরি শুরু হয়েছিল একটা CV দিয়ে",
+      "description": "২০১৬ সালে বাংলাদেশ ব্যাংক থেকে প্রায় একশো কোটি ডলার সরানোর চেষ্টা হয়েছিল। শুরুটা হয়েছিল একটা চাকরির আবেদনের ইমেইল দিয়ে, আর বেশিরভাগটা আটকে গিয়েছিল একটা বানান ভুলে।\n\nএক বছর ধরে একটা লুকোনো প্রোগ্রাম ব্যাংকের কম্পিউটারে বসে দেখেছে, টাকা কীভাবে পাঠানো হয়। তারপর এমন এক রাত বেছে নেওয়া হলো, যখন ঢাকা, নিউ ইয়র্ক আর ফিলিপাইনে টানা ছুটি। ৩৫টা অনুরোধ গেল, আর যে প্রিন্টারে সেগুলোর কাগজ বেরোনোর কথা, সেটাও আটকে দেওয়া হলো। শেষ পর্যন্ত একটা \"Fandation\" বানানে পথের এক ব্যাংকের সন্দেহ হলো, আর তাতেই থেমে গেল প্রায় ৮৫ কোটি ডলারের লেনদেন।\n\nআপনার ইনবক্সে অচেনা কারও ফাইল এলে খোলার আগে কী দেখেন? কমেন্টে লিখুন।\n\nঅ্যানিমেশনে ঘটনাটা সহজ করে দেখানো হয়েছে। \"লুকোনো প্রোগ্রাম\"-এর কালো চরিত্রটা একটা রূপক।\n\nতথ্যসূত্র (ভুল পেলে কমেন্টে জানান):\n• BBC-র The Lazarus Heist অবলম্বনে, The Daily Star: https://www.thedailystar.net/tech-startup/news/when-north-korean-hackers-almost-pulled-billion-dollar-heist-bangladesh-bank-2115317\n• প্রিন্টারের ঘটনা, The Financial Express: https://thefinancialexpress.com.bd/national/reserve-heist-started-with-a-malfunctioning-printer-bbc-report-says-1624292838\n• বানান ভুল ও আটকে যাওয়া লেনদেন, OCCRP: https://occrp.org/en/news/bangladesh-typo-triggers-alarm-prevents-billion-dollar-bank-heist\n• পুরো ঘটনা: https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery\n\n#রিজার্ভচুরি #বাংলাদেশব্যাংক #সাইবারনিরাপত্তা",
+      "published": "2026-11-30T15:40:36+00:00",
+      "views": 105,
+      "short": true,
+      "topic": "work"
+    },
+    {
       "id": "iBn_eKt2E1w",
       "title": "সব মাস ২৮ দিনের হলে কী হতো?",
       "description": "প্রতিটা মাস ঠিক ২৮ দিনের, প্রতি মাস শুরু রবিবারে, শেষ শনিবারে। এমন ক্যালেন্ডার সত্যিই বানানো হয়েছিল।\nআর কোডাক কোম্পানি ১৯৮৯ সাল পর্যন্ত এই ১৩ মাসের ক্যালেন্ডারেই চলেছে।\n\n১৯০২ সালে মোজেস কটসওয়ার্থ বছরটাকে ১৩টা সমান মাসে ভাগ করলেন, জুন আর জুলাইয়ের মাঝে বসালেন নতুন মাস \"সল\"। লিগ অব নেশনস ১৩০টা প্রস্তাবের মধ্যে এটাকেই সেরা বেছেছিল। কিন্তু ১৩ × ২৮ = ৩৬৪, আর বাকি একটা দিন কোনো সপ্তাহে পড়ে না। সেই একটা দিনের জন্যই পৃথিবী এটা নেয়নি।\n\nআপনি হলে কোনটা নিতেন, ১২ মাস না ১৩ মাস? কমেন্টে শুধু সংখ্যাটা লিখুন।\n\nতথ্যসূত্র (ভুল পেলে কমেন্টে জানান):\n• International Fixed Calendar: https://en.wikipedia.org/wiki/International_Fixed_Calendar\n• IISG, A Matter of Time: https://www.iisg.nl/collections/matter-of-time/fixed-calendar.php\n• ১৯৩১ সালে লিগ অব নেশনসে ধর্মীয় আপত্তি (JTA আর্কাইভ): https://www.jta.org/archive/jewish-case-against-shifting-sabbath-presented-to-league-of-nations-calendar-reform-conference-by-ch\n\n#ক্যালেন্ডার #ইতিহাস #বিজ্ঞান",
       "published": "2026-11-26T12:00:20+00:00",
-      "views": 65,
+      "views": 66,
       "short": true,
       "topic": "basics"
     },
@@ -73,7 +82,7 @@ window.IGNOTO = {
       "title": "Enter চাপার পর ChatGPT-এর ভেতরে যা হয় 🤯 #shorts",
       "description": "Enter চাপার পরের এক সেকেন্ড, slow motion-এ। আপনার লেখা কীভাবে token হয়, সংখ্যা হয়, attention দিয়ে মানে বোঝে, আর এক শব্দ এক শব্দ করে উত্তর বানায়।\n\nএটা বুঝলে ৩টা অভ্যাস নিজে থেকেই আসে: ১. যেমন উত্তর চান, তার একটা উদাহরণ দিন ২. লিখুন \"আগে ধাপে ধাপে ভাবো, তারপর উত্তর দাও\" ৩. উত্তর ভুল হলে তর্ক না করে নিজের প্রশ্নটাই edit করুন (✏️)\n\nতিনটা ready প্রম্পট pinned comment-এ।\n\n#ChatGPT #AI #প্রম্পট #বাংলা #AIবাংলা #shorts",
       "published": "2026-10-29T12:30:04+00:00",
-      "views": 446,
+      "views": 447,
       "short": true,
       "topic": "basics"
     },
