@@ -1,5 +1,5 @@
 window.IGNOTO = {
-  "updated": "2026-12-27T03:52:44.476Z",
+  "updated": "2026-12-27T12:30:53.286Z",
   "topics": [
     {
       "id": "safety",
